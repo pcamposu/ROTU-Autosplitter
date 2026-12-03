@@ -1,10 +1,10 @@
 # ROTU-Autosplitter
 
-LiveSplit autosplitter for *The Incredibles: Rise of the Underminer* (the 2005 PC game), made for Glitchless runs. RTA, so no load removal, just the real clock.
+LiveSplit autosplitter for *The Incredibles: Rise of the Underminer* (the 2005 PC game), works for every full-game category (Any%, 100%, Glitchless, Upgradeless, NG+, Extended Cheat%). RTA, so no load removal, just the real clock.
 
 It does what you'd do by hand, minus the part where you forget:
 
-- **Start:** you pick "No" on the autosave prompt in New Game.
+- **Start:** you pick "No" on the autosave prompt in New Game. For NG+ / Extended Cheat%, it's when you say "Yes" to re-enter stage 1. NG+ from a loaded save? Turn on the practice option below.
 - **Split:** you close the upgrade screen at the end of a level.
 - **End:** the Underminer crashes into his robot.
 - **Reset:** you're back at the main menu. Not after a finished run, your time stays.

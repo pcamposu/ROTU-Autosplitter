@@ -1,9 +1,10 @@
 // The Incredibles: Rise of the Underminer (PC) - LiveSplit Autosplitter
 // Author: pcamposu
-// Category: Glitchless (RTA)
+// Categories: all full-game categories (RTA)
 // Game version: INCROTU.exe (MD5 708711aad9e263d6077cc0eba27a0c0e)
 //
-// Start: choosing "No" on the autosave prompt when starting a New Game.
+// Start: choosing "No" on the autosave prompt when starting a New Game,
+//        or "Yes" to re-enter stage 1 (NG+ / Extended Cheat%).
 // Split: closing the upgrade screen at the end of each level.
 // End:   the Underminer crashes into his robot at the end of Last Ditch Effort.
 // Reset: returning to the main menu (except after a finished run).
