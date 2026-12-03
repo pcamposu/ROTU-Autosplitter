@@ -23,7 +23,7 @@ state("INCROTU")
 
 startup
 {
-    vars.Names = new[] { "Underminer Threat", "Digging Deeper", "Reset Station", "Blizzard Backdoor",
+    vars.Names = new[] { "Underminer Threat", "Digging Deeper", "Sludge Station", "Blizzard Backdoor",
         "Magnomizer Guardian", "Magnomizer", "Giant Robot Factory", "The Crustodian",
         "Underwater Station", "The Corrupterator" };
 
